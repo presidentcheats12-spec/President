@@ -1,0 +1,8 @@
+pkg update && pkg upgrade -y
+pkg install clang python python-pip ncurses-utils -y
+pip install pyTelegramBotAPI
+
+clang -pthread -O2 -o bgmi BGMI_3.c -lm
+chmod +x bgmi
+
+python P.py
